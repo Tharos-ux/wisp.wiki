@@ -37,7 +37,7 @@ Only database creation and prediction won't cover all use-cases ; many other scr
 
 * `utilities.py format_tool path/to/reference/genomes` will rename, accordingly to classification, fresh retrieved genomes
 * `utilities.py aggregate path/to/output` will gather information from all reads of a meta-genomic sample output to a single file
-* `utilities.py database_features path/to/database` will plot features used by XGBoost models as surfaces
+* `utilities.py database_features path/to/database output/path/for/figures` will plot features used by XGBoost models as surfaces
 * `utilities.py kmers_signatures path/to/reference/genomes` will plot kmer signatures variations of a set of genomes
 * `utilities.py compare_outputs ["path/to/output/1","path/to/output/2", ...] ` will aggregate in a .csv file results from different folders
 * `utilities.py clean_rename path/to/reference/genomes` will suppress conflicting characters from genome names

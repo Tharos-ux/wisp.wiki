@@ -43,8 +43,8 @@ Only database creation and prediction won't cover all use-cases ; many other scr
 * `utilities.py clean_rename path/to/reference/genomes` will suppress conflicting characters from genome names
 * `utilities.py summary_to_dl path/to/summary_assembly.txt path/to/reference/genomes` will download a set of genomes to specified folder
 * `utilities.py destroy_sequence path/to/reference/genomes output/path/for/genomes 0.06` will add random sequencing errors to reference genomes
-* `utilities.py clean_minion path/to/minion/genomes` will extract sequences matching length condition and will erase header
-* `utilities.py extract_genomes 3 path/to/reference/genomes output/path/for/genomes` will extract all genomes having at least 3 relatives at family level from reference genomes directory into output path
+* `**utilities.py clean_minion** path/to/minion/genomes` will extract sequences matching length condition and will erase header
+* `**utilities.py extract_genomes** 3 path/to/reference/genomes output/path/for/genomes` will extract all genomes having at least 3 relatives at family level from reference genomes directory into output path
 * `wisp_lib/parameters_init.py your_parameter_file` will create a parameters file with default parameters (you need to edit those according to your own directory set!)
 * `wisp.py parameters_files/your_parameter_file -b` will construct the database with parameters defined in parameters file
 * `wisp.py parameters_files/your_parameter_file` will bin samples against the database with parameters defined in parameters file

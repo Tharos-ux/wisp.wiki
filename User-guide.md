@@ -3,8 +3,11 @@
 ## Using conda
 
 Step 1 : clone repository with `git clone git@github.com:Tharos-ux/wisp.git`
+
 Step 2 : navigate to main `wisp` package with `cd wisp/`
+
 Step 3 : execute the environment config tool with `bash env.sh`
+
 You may then use WISP through `wisp.sh` or `wisp_pipeline.sh`. It is useful for clusters.
 
 Usage :
@@ -26,8 +29,11 @@ bash wisp.sh "/path/to/your/conda/env" "wisp.py parameters_files/your_parameter_
 ## Without conda
 
 Step 1 : clone repository with `git clone git@github.com:Tharos-ux/wisp.git`
+
 Step 2 : navigate to main `wisp` package with `cd wisp/`
+
 Step 3 : python -m pip install -r requirements.txt
+
 You may then use WISP through `wisp.py`
 
 Usage :

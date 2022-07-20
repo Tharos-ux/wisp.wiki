@@ -47,6 +47,11 @@ mkdir -p output/job_name
 # Put your reference genomes and samples to predict in resp. first and second folder you've just created
 # WARNING : names must be consistent with the ones inside your parameters file !
 
+# DOWNLOAD REFERENCE GENOMES
+python utilities.py summary_to_dl summary_file.txt your/output/folder
+# ... OR NAME THEM IF YOU DOWNLOADED THEM WITH BATCH.ENTREZ
+python utilities.py format_tool path/to/genomes
+
 # BUILD DB
 python wisp.py parameters_files/your_parameter_file -b
 

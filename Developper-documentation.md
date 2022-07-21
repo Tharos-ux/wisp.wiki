@@ -44,9 +44,9 @@ Those support functions, however, are specific to WISP.
 
 ### Other files
 
-`_version` and `versioneer` handles version managment to track program current version and displaying it in reports and such.
-`setup` and `MANIFEST` are about creating the package (future PyPi distribution intended).
-`Dockerfile` is an attempt to create a Docker env.
-`processing` is about testing leave-one-out (see [report](https://github.com/Tharos-ux/wisp/blob/master/preview/Bacterial_families_identification_from_long_reads___machine_learning_with_XGBoost_.pdf)).
-`wisp_pipeline` is about executing full pipeline over a set of files.
-`env` is about creating conda environment and directories.
+* `_version` and `versioneer` handles version managment to track program current version and displaying it in reports and such.
+* `setup` and `MANIFEST` are about creating the package (future PyPi distribution intended).
+* `Dockerfile` is an attempt to create a Docker env.
+* `processing` is about testing leave-one-out (see [report](https://github.com/Tharos-ux/wisp/blob/master/preview/Bacterial_families_identification_from_long_reads___machine_learning_with_XGBoost_.pdf)).
+* `wisp_pipeline` is about executing full pipeline over a set of files.
+* `env` is about creating conda environment and directories.

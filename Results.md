@@ -1,8 +1,6 @@
 # Results
 
-Results are currently exported into a set of plots, a tex file and a json file, in order to easily overview data or fetch it to another program.
-
-**How to interpret a report**
+Results are currently exported into a set of plots, a tex file and a json file, in order to easily overview data or fetch it to another program. You will find those in the `output folder` you choose inside your [parameters file](https://github.com/Tharos-ux/wisp/wiki/User-guide#parameters-file)
 
 For each classification level, you get a set of infos. You may get even more with `'full_test_set': verbose` but compute time will be higher. The first row tells the global classification result, based upon the reads selection method you choose.
 At the end of the report, you may find the full parameters set you used on this particular sample, for archiving purposes.

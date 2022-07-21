@@ -2,7 +2,7 @@
 
 This wiki aims to describe program structure in order to keep it maintainable. It will focus upon the python files and their core functions rather than bash scripts, usage or biological data treatment. For a quick start, [user guide](https://github.com/Tharos-ux/wisp/wiki/User-guide) section will cover how to install and how to call for classes. For developers, you may find [class structure](https://github.com/Tharos-ux/wisp/wiki/Developper-documentation) here.
 
-In this first section, I will focus on explaining how WISP works, not on a programmatic level but rather where the files are stored, which are the folders you may want to edit or not and such.
+In this first section, I will focus on explaining how WISP works, not on a programmatic level but rather where the files are stored, which are the folders you may want to edit or not and such. The structure can be a little confusing, but it aims to accommodate at best with all limitations. You can set up all databases and reference genomes, outputs and inputs outside of the program (when you query large amounts of data, it is useful to do so) : the parameters files (which we will go more in-depth review later on) will give input and output paths for program.
 
 # Folders walkthrough
 

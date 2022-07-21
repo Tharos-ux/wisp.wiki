@@ -1,6 +1,6 @@
 # Installation
 
-:information_source: This section will only cover the bases of usage. If you're familiar with command line, head over [Advanced user]() part.
+:information_source: This section will only cover the bases of usage. If you're familiar with command line, head over [Advanced user](https://github.com/Tharos-ux/wisp/wiki/Advanced-user) part.
 
 Depending on if you want (or have) conda, you can follow one or the other procedure. Though, it is recommended to use it, as all prerequisites will be met this way. Otherwise, you need **Python 3.10 or above** with **last version of pip** (`python -m pip install --upgrade pip`) before starting this guide.
 

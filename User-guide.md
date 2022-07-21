@@ -48,3 +48,61 @@ Only database creation and prediction won't cover all use-cases ; many other scr
 * `wisp_lib/parameters_init.py your_parameter_file` will create a parameters file named *your_parameter_file* with default parameters (you need to edit those according to your own directory set!)
 * `wisp.py parameters_files/your_parameter_file -b` will construct the database with parameters defined in parameters file
 * `wisp.py parameters_files/your_parameter_file` will bin samples against the database with parameters defined in parameters file
+
+# Parameters file
+
+The structure of the file is simple : it is a python dictionary, which will be save to a .json file.
+It contains all path names and algorithm parameters.
+
+```python
+    params_job: dict = {
+        # subreads size and max. of reads in sample
+        'window_size': 10000,
+        'sampling_objective': 500,
+        # params for your database here [kmer_size, subsampling_depth, pattern]
+        'domain_ref': [5, 50, [1, 1, 1, 1, 1]],
+        'phylum_ref': [5, 100, [1, 1, 1, 1, 1]],
+        'group_ref': [4, 100, [1, 1, 1, 1]],
+        'order_ref': [4, 100, [1, 1, 1, 1]],
+        'family_ref': [4, 100, [1, 1, 1, 1]],
+        'merged_ref': [4, 50, [1, 1, 1, 1]],
+        # params for your sample here [kmer_size, pattern]
+        'domain_sample': [5, [1, 1, 1, 1, 1]],
+        'phylum_sample': [5, [1, 1, 1, 1, 1]],
+        'group_sample': [4, [1, 1, 1, 1]],
+        'order_sample': [4, [1, 1, 1, 1]],
+        'family_sample': [4, [1, 1, 1, 1]],
+        'merged_sample': [4, [1, 1, 1, 1]],
+        # 'input' : location of reference genomes
+        'input_train': f"path/to/directory/train/",
+        # 'input_unk' : location of unk genomes
+        'input_unk': f"path/to/directory/unk/",
+        # 'output' : output for database
+        'database_output': f"path/to/directory/data/",
+        'reports_output': f"path/to/directory/output/jobname/",
+        # parameters for exploration and algorithm
+        'threshold': 0.10,
+        'nb_boosts': 10,
+        'tree_depth': 10,
+        # parameters regarding results
+        'test_mode': 'no_test',  # 'no_test', 'min_set', 'verbose'
+        # parameter for read selection, significance for softprob
+        'reads_th': 0.1,
+        'selection_mode': 'delta_mean',  # 'min_max','delta_mean','delta_sum'
+        # force rebuilding full model, when you re-use a database but you changed model parameters
+        'force_model_rebuild': False,  # never set true in multithread mode
+        # tells the software if should consider both orientations or assume it is 3' -> 5' and computes canonical kmers
+        'single_way': True,
+        'targeted_level': 'family',  # domain, phylum, group, order, family
+        'levels_list': ['domain', 'phylum', 'group', 'order', 'family'],
+        'abundance_threshold': 0.25,
+        # to fetch WISP genomes from refseq
+        'email': 'siegfried.dubois@inria.fr',
+        'annotate_path': 'path/to/genomes/for/something/',
+        'accession_numbers': 'path/to/assembly_summary.txt',
+        # name for database
+        'db_name': "dbname",
+        'prefix_job': "jobprefix",
+        'log_file': "name_for_log_file"
+    }
+```

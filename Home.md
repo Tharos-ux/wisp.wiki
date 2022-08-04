@@ -8,7 +8,7 @@ In this first section, I will focus on explaining how WISP works, not on a progr
 
 For the following lines, I will assume you are inside the main `wisp` folder. When you want to use any command described in the [user guide](https://github.com/Tharos-ux/wisp/wiki/2.-User-guide), it is in this directory you must be in your terminal.
 
-The folder named `preview` contains some documentation and figures for this wiki and readme having figures and such. For parameters files, a folder `parameters_files` containing files that were used for the [article](https://github.com/Tharos-ux/wisp/blob/master/preview/Bacterial_families_identification_from_long_reads___machine_learning_with_XGBoost_.pdf) and the subsequent [report](). You may edit those, rename them, create new ones... according to your needs (see [how to edit](https://github.com/Tharos-ux/wisp/wiki/2.-User-guide#parameters-file) such files).
+The folder named `preview` contains some documentation and figures for this wiki and readme having figures and such. For parameters files, a folder `parameters_files` containing files that were used for the [article](https://github.com/Tharos-ux/wisp/blob/master/preview/Bacterial_families_identification_from_long_reads___machine_learning_with_XGBoost_.pdf) and the subsequent [report](https://github.com/Tharos-ux/wisp/blob/master/preview/biology_report.pdf). You may edit those, rename them, create new ones... according to your needs (see [how to edit](https://github.com/Tharos-ux/wisp/wiki/2.-User-guide#parameters-file) such files).
 
 ## Program folders
 
